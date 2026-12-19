@@ -1,14 +1,14 @@
 # Language statistics only. Keep application code and tests in the count.
 # Python release, launcher and CI helpers remain part of this repository.
-/.github/ci/policy.py -linguist-detectable
-/scripts/check_launcher.py -linguist-detectable
-/scripts/check_package.py -linguist-detectable
-/scripts/check_release.py -linguist-detectable
-/scripts/check_tech_refresh.py -linguist-detectable
-/scripts/local_sdk11_stage.py -linguist-detectable
-/scripts/package_panel.py -linguist-detectable
-/scripts/prepare_local_linux_tools.py -linguist-detectable
-/scripts/qualify_tech_refresh.py -linguist-detectable
-/scripts/run_bounded.py -linguist-detectable
-/tools/check_dotnet11.py -linguist-detectable
-/tools/sdk11_ci_facts.py -linguist-detectable
+.github/ci/policy.py linguist-detectable=false
+scripts/check_launcher.py linguist-detectable=false
+scripts/check_package.py linguist-detectable=false
+scripts/check_release.py linguist-detectable=false
+scripts/check_tech_refresh.py linguist-detectable=false
+scripts/local_sdk11_stage.py linguist-detectable=false
+scripts/package_panel.py linguist-detectable=false
+scripts/prepare_local_linux_tools.py linguist-detectable=false
+scripts/qualify_tech_refresh.py linguist-detectable=false
+scripts/run_bounded.py linguist-detectable=false
+tools/check_dotnet11.py linguist-detectable=false
+tools/sdk11_ci_facts.py linguist-detectable=false
