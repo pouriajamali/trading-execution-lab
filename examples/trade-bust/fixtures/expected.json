@@ -1,0 +1,72 @@
+[
+  {
+    "Position": 10,
+    "Held": false,
+    "Reason": "fill"
+  },
+  {
+    "Position": 0,
+    "Held": false,
+    "Reason": "fill"
+  },
+  {
+    "Position": 10,
+    "Held": true,
+    "Reason": "trade-busted"
+  },
+  {
+    "Position": 10,
+    "Held": true,
+    "Reason": "risk-cap-and-review"
+  },
+  {
+    "Position": 10,
+    "Held": true,
+    "Reason": "duplicate"
+  },
+  {
+    "Position": 10,
+    "Held": true,
+    "Reason": "accepted-risk-reducing"
+  },
+  {
+    "Position": 10,
+    "Held": true,
+    "Reason": "reconciled"
+  },
+  {
+    "Position": 10,
+    "Held": false,
+    "Reason": "resumed"
+  },
+  {
+    "Position": 10,
+    "Held": false,
+    "Reason": "risk-cap"
+  },
+  {
+    "Position": 10,
+    "Held": false,
+    "Reason": "accepted-risk-reducing"
+  },
+  {
+    "Position": 10,
+    "Held": true,
+    "Reason": "unknown-execution"
+  },
+  {
+    "Position": 10,
+    "Held": true,
+    "Reason": "review-hold"
+  },
+  {
+    "Position": 10,
+    "Held": true,
+    "Reason": "conflicting-message"
+  },
+  {
+    "Position": 10,
+    "Held": true,
+    "Reason": "approval-needs-current-reconciliation"
+  }
+]

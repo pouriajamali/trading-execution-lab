@@ -1,0 +1,86 @@
+[
+  {
+    "Id": "f1",
+    "Kind": "fill",
+    "Quantity": 10,
+    "Execution": "BUY-10"
+  },
+  {
+    "Id": "f2",
+    "Kind": "fill",
+    "Quantity": -10,
+    "Execution": "SELL-10"
+  },
+  {
+    "Id": "b1",
+    "Kind": "bust",
+    "Quantity": 0,
+    "Execution": "SELL-10"
+  },
+  {
+    "Id": "o1",
+    "Kind": "order",
+    "Quantity": 3,
+    "Execution": null
+  },
+  {
+    "Id": "b1",
+    "Kind": "bust",
+    "Quantity": 0,
+    "Execution": "SELL-10"
+  },
+  {
+    "Id": "o2",
+    "Kind": "order",
+    "Quantity": -1,
+    "Execution": null
+  },
+  {
+    "Id": "r1",
+    "Kind": "reconcile",
+    "Quantity": 10,
+    "Execution": null
+  },
+  {
+    "Id": "s1",
+    "Kind": "ops-approve",
+    "Quantity": 0,
+    "Execution": "r1"
+  },
+  {
+    "Id": "o3",
+    "Kind": "order",
+    "Quantity": 3,
+    "Execution": null
+  },
+  {
+    "Id": "o4",
+    "Kind": "order",
+    "Quantity": -1,
+    "Execution": null
+  },
+  {
+    "Id": "b2",
+    "Kind": "bust",
+    "Quantity": 0,
+    "Execution": "MISSING"
+  },
+  {
+    "Id": "o5",
+    "Kind": "order",
+    "Quantity": 1,
+    "Execution": null
+  },
+  {
+    "Id": "f1",
+    "Kind": "fill",
+    "Quantity": 11,
+    "Execution": "BUY-10"
+  },
+  {
+    "Id": "s2",
+    "Kind": "ops-approve",
+    "Quantity": 0,
+    "Execution": "r1"
+  }
+]

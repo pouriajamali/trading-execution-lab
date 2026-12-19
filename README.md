@@ -1,5 +1,14 @@
 # Trading Execution Lab — C# order state and reserved exposure
 
+<!-- portfolio-case-T1 -->
+## Trade bust and risk replay
+
+Flat → exchange trade bust → long exposure → risk decision.
+
+[Offline demo and local checks](examples/trade-bust/README.md) · [Design decision](examples/trade-bust/ADR.md) · [Case study](examples/trade-bust/ARTICLE.md)
+
+Author and maintainer: [Pouria Jamali](https://github.com/pouriajamali).
+
 <!-- reviewer-entry:begin -->
 ## Start with the implementation
 

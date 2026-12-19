@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <UseAppHost>false</UseAppHost>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <Authors>Pouria Jamali</Authors>
+    <Company>Pouria Jamali</Company>
+  </PropertyGroup>
+</Project>
