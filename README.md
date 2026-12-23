@@ -1,5 +1,7 @@
 # Trading Execution Lab — C# order state and reserved exposure
 
+[Trade bust and risk replay · v0.6.0-preview.3](https://github.com/pouriajamali/trading-execution-lab/releases/tag/v0.6.0-preview.3) · Maintained by [Pouria Jamali](https://github.com/pouriajamali) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+
 <!-- reviewer-entry:begin -->
 ## Start with the implementation
 
@@ -11,8 +13,6 @@ The C# model and persistence layer carry the order-state and exposure rules. Pyt
 
 The existing setup, validation results and release boundaries continue below.
 <!-- reviewer-entry:end -->
-
-[![Historical .NET10 baseline CI](https://github.com/pouriajamali/trading-execution-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/pouriajamali/trading-execution-lab/actions/workflows/ci.yml)
 
 [Try the browser demo](https://pouriajamali.site/demo/operator-panel/) · [Download the local panel](https://github.com/pouriajamali/trading-execution-lab/releases/tag/v0.6.0-preview.2) · [Engineering proof](docs/CASE-STUDY.md) · [Scope](SCOPE.md)
 
@@ -239,7 +239,7 @@ power loss, the browser UI or an exchange.
   model and 24 original cases unchanged. Local Windows SDK 10.0.403/runtime 10.0.14:
   33 passed, 0 skips; finite measurement contract passed for all 15 batches. The CI
   badge links to Windows/Linux correctness runs. Historical v0.3 runs retain
-  their measurement artifacts; current CI checks actual packages without fresh profiling.
+  their measurement artifacts; the archived checks cover packages without fresh profiling.
   Inspect the exact release commit and downloadable source when assessing delivery.
 - **v0.2.0:** source-only release; `net10.0` and SDK 10 on Ubuntu/Windows CI. Order
   model and 24 cases unchanged. Historical local Windows check on 28 October 2026:
@@ -274,7 +274,7 @@ Independent synthetic portfolio material created with AI assistance in October�
 2026 for Pouria Jamali. No employer/private-project source, real account/market
 data or broker connection is included.
 
-[CI resource policy](docs/CI-POLICY.md): documentation-only changes get real lightweight document/pipeline checks; source, tag and manual runs retain native validation. Published runtime tags and release assets remain unchanged.
+[CI resource policy](docs/CI-POLICY.md): the workflow definition separates documentation checks from native validation. GitHub Actions is disabled. Published runtime tags and release assets remain unchanged.
 
 ## .NET 11 preview and local validation
 
