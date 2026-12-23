@@ -30,8 +30,7 @@ public sealed class BoundaryTests : IDisposable
             DateTime.UtcNow.AddMinutes(2), new SigningCredentials(new SymmetricSecurityKey(key), SecurityAlgorithms.HmacSha256)));
     private async Task<WebApplication> Api(DurableGate store, bool panel = false)
     {
-        var builder = WebApplication.CreateBuilder();
-        builder.WebHost.UseTestServer();
+        var builder = TestApiBuilder.Create();
         GateApi.Configure(builder, key);
         if (panel) PanelApi.Configure(builder);
         var app = builder.Build();

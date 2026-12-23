@@ -77,8 +77,7 @@ public sealed class TechRefreshCompatibilityTests : IDisposable
             new SigningCredentials(new SymmetricSecurityKey(key), SecurityAlgorithms.HmacSha256)));
         async Task<WebApplication> Open()
         {
-            var builder = WebApplication.CreateBuilder();
-            builder.WebHost.UseTestServer();
+            var builder = TestApiBuilder.Create();
             GateApi.Configure(builder, key);
             var app = builder.Build();
             GateApi.Map(app, new DurableGate(path, 10));

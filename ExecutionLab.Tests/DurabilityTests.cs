@@ -144,8 +144,7 @@ public sealed class DurabilityTests : IDisposable
     {
         var store = Ready();
         byte[] key = RandomNumberGenerator.GetBytes(64);
-        var builder = WebApplication.CreateBuilder();
-        builder.WebHost.UseTestServer();
+        var builder = TestApiBuilder.Create();
         GateApi.Configure(builder, key);
         await using var app = builder.Build();
         GateApi.Map(app, store);
@@ -200,8 +199,7 @@ public sealed class DurabilityTests : IDisposable
         var store = Ready();
         var signingKey = RandomNumberGenerator.GetBytes(32);
         var code = Convert.ToHexString(RandomNumberGenerator.GetBytes(16));
-        var builder = WebApplication.CreateBuilder();
-        builder.WebHost.UseTestServer();
+        var builder = TestApiBuilder.Create();
         GateApi.Configure(builder, signingKey);
         PanelApi.Configure(builder);
         await using var app = builder.Build();
@@ -258,8 +256,7 @@ public sealed class DurabilityTests : IDisposable
             now.AddMinutes(2), new SigningCredentials(new SymmetricSecurityKey(signingKey), SecurityAlgorithms.HmacSha256)));
         async Task<WebApplication> Api(DurableGate gate)
         {
-            var builder = WebApplication.CreateBuilder();
-            builder.WebHost.UseTestServer();
+            var builder = TestApiBuilder.Create();
             GateApi.Configure(builder, signingKey);
             var app = builder.Build();
             GateApi.Map(app, gate);
