@@ -33,6 +33,11 @@ installation or account. Start with 4 filled lots and 3 working lots against a
 2. Replay the same request: exposure stays at 9.
 3. Submit another 2 lots with a new order ID: the gate denies it.
 
+```mermaid
+flowchart LR
+    A["7 of 10 lots"] --> B["Reserve 2 · exposure 9"] --> C["Replay same ID · still 9"] --> D["New ID for 2 · denied"]
+```
+
 The browser demo uses a synthetic JavaScript model. The downloadable local panel
 below runs against the actual .NET API and SQLite sample; they are separate
 implementations. For the transaction and recovery decisions, follow the
@@ -237,8 +242,8 @@ power loss, the browser UI or an exchange.
   secret: tests use TestServer, temporary SQLite files and random ephemeral keys.
 - **v0.3.0:** additive host/measurement projects and 9 hosting cases; core
   model and 24 original cases unchanged. Local Windows SDK 10.0.403/runtime 10.0.14:
-  33 passed, 0 skips; finite measurement contract passed for all 15 batches. The CI
-  badge links to Windows/Linux correctness runs. Historical v0.3 runs retain
+  33 passed, 0 skips; finite measurement contract passed for all 15 batches. The [workflow history](https://github.com/pouriajamali/trading-execution-lab/actions/workflows/ci.yml)
+  records earlier Windows/Linux correctness runs. Historical v0.3 runs retain
   their measurement artifacts; the archived checks cover packages without fresh profiling.
   Inspect the exact release commit and downloadable source when assessing delivery.
 - **v0.2.0:** source-only release; `net10.0` and SDK 10 on Ubuntu/Windows CI. Order
