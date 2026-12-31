@@ -1,0 +1,26 @@
+[
+  {
+    "Position": 2, "Reserved": 12, "State": "pending", "Reason": "deferred", "Applied": [],
+    "Pending": [{ "Id": "a4", "Execution": "A", "Revision": 4, "WaitingFor": 1 }]
+  },
+  {
+    "Position": 5, "Reserved": 9, "State": "pending", "Reason": "applied", "Applied": ["b1"],
+    "Pending": [{ "Id": "a4", "Execution": "A", "Revision": 4, "WaitingFor": 1 }]
+  },
+  {
+    "Position": 12, "Reserved": 2, "State": "pending", "Reason": "applied", "Applied": ["a1"],
+    "Pending": [{ "Id": "a4", "Execution": "A", "Revision": 4, "WaitingFor": 2 }]
+  },
+  {
+    "Position": 5, "Reserved": 9, "State": "pending", "Reason": "applied", "Applied": ["a2"],
+    "Pending": [{ "Id": "a4", "Execution": "A", "Revision": 4, "WaitingFor": 3 }]
+  },
+  {
+    "Position": 5, "Reserved": 9, "State": "pending", "Reason": "duplicate", "Applied": [],
+    "Pending": [{ "Id": "a4", "Execution": "A", "Revision": 4, "WaitingFor": 3 }]
+  },
+  {
+    "Position": 9, "Reserved": 5, "State": "settled", "Reason": "applied", "Applied": ["a3", "a4"],
+    "Pending": []
+  }
+]

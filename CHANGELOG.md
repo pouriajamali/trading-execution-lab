@@ -1,5 +1,11 @@
 # Changes
 
+## v0.6.0-preview.4 — Trade Bust and Risk Replay
+
+- Bring the standalone trade-bust example into the default branch. Add revision replay for a partially filled synthetic order, with deferred corrections, exact duplicate handling and restart from a flushed journal.
+- Add a numeric fixture and a verifier for 120 equivalent arrival orders, invalid streams, forced process stops and journal mismatch or truncation.
+- Retain the earlier position-only input and output. See the [example and upgrade guide](examples/trade-bust/README.md).
+
 ## Source regression M1 — 10 November 2026 (source only)
 
 - Add one actual-API TestServer case that withholds a completed response after

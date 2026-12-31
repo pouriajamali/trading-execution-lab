@@ -1,8 +1,11 @@
 # Trading Execution Lab — C# order state and reserved exposure
 
-[Cancelling an order while the strategy is stuck](examples/strategy-cancel/README.md) · Standalone .NET 10 demo. Run five local cases with a separate worker process and a simulated venue.
+Replay synthetic order and execution events in C# to see when a fill changes position, when outstanding lots stay reserved, and what survives a process restart.
 
-[Trade bust and risk replay · v0.6.0-preview.3](https://github.com/pouriajamali/trading-execution-lab/releases/tag/v0.6.0-preview.3) · Maintained by [Pouria Jamali](https://github.com/pouriajamali) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+- [Trade Bust and Risk Replay](examples/trade-bust/README.md) runs on .NET 10. A late second correction waits for the missing revision. Equivalent delivery orders settle at **9 lots of position and 5 reserved** after replay.
+- [Cancelling an order while the strategy is stuck](examples/strategy-cancel/README.md) runs five local cases with a separate worker process and a simulated venue on .NET 10.
+
+[Preview releases](https://github.com/pouriajamali/trading-execution-lab/releases) · Maintained by [Pouria Jamali](https://github.com/pouriajamali) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
 
 <!-- reviewer-entry:begin -->
 ## Start with the implementation
@@ -11,9 +14,6 @@ The C# model and persistence layer carry the order-state and exposure rules. Pyt
 
 [OrderGate.cs](ExecutionLab/OrderGate.cs) → [DurableGate.cs](ExecutionLab.Persistence/DurableGate.cs) → [DurabilityTests.cs](ExecutionLab.Tests/DurabilityTests.cs)
 
-[Open the browser demo](https://pouriajamali.site/demo/operator-panel/) · [Preview releases](https://github.com/pouriajamali/trading-execution-lab/releases)
-
-The existing setup, validation results and release boundaries continue below.
 <!-- reviewer-entry:end -->
 
 [Try the browser demo](https://pouriajamali.site/demo/operator-panel/) · [Download the local panel](https://github.com/pouriajamali/trading-execution-lab/releases/tag/v0.6.0-preview.2) · [Engineering proof](docs/CASE-STUDY.md) · [Scope](SCOPE.md)
