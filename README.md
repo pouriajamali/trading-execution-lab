@@ -1,5 +1,7 @@
 # Trading Execution Lab — C# order state and reserved exposure
 
+[Cancelling an order while the strategy is stuck](examples/strategy-cancel/README.md) · Standalone .NET 10 demo. Run five local cases with a separate worker process and a simulated venue.
+
 [Trade bust and risk replay · v0.6.0-preview.3](https://github.com/pouriajamali/trading-execution-lab/releases/tag/v0.6.0-preview.3) · Maintained by [Pouria Jamali](https://github.com/pouriajamali) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
 
 <!-- reviewer-entry:begin -->
