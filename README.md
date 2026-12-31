@@ -2,8 +2,11 @@
 
 Replay synthetic order and execution events in C# to see when a fill changes position, when outstanding lots stay reserved, and what survives a process restart.
 
-- [Trade Bust and Risk Replay](examples/trade-bust/README.md) runs on .NET 10. A late second correction waits for the missing revision. Equivalent delivery orders settle at **9 lots of position and 5 reserved** after replay.
-- [Cancelling an order while the strategy is stuck](examples/strategy-cancel/README.md) runs five local cases with a separate worker process and a simulated venue on .NET 10.
+[Trade Bust and Risk Replay](examples/trade-bust/README.md) runs on .NET 10. A late second correction waits for the missing revision. Equivalent delivery orders settle at **9 lots of position and 5 reserved** after replay.
+
+**Cancellation demo (.NET 10).** [Run five cancellation scenarios](examples/strategy-cancel/README.md) with a simulated venue. When a strategy stalls, seven contracts stay reserved. In a separate case, two more contracts fill and five stay reserved when the final cancellation confirmation never arrives.
+
+The main project pins SDK `11.0.100`. To run the cancellation demo with SDK 10 and ASP.NET Core, copy only `Program.cs` and `Trading.csproj` from `examples/strategy-cancel/` to an empty folder outside the repository. The linked guide includes the commands.
 
 [Preview releases](https://github.com/pouriajamali/trading-execution-lab/releases) · Maintained by [Pouria Jamali](https://github.com/pouriajamali) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
 
@@ -285,7 +288,7 @@ data or broker connection is included.
 
 ## .NET 11 preview and local validation
 
-Version0.6.0-preview.1 uses SDK 11.0.100, net11.0, C# 15 and stable runtime 11.0.0.
+Version 0.6.0-preview.1 uses SDK 11.0.100, net11.0, C# 15 and stable runtime 11.0.0.
 The original 57 C# cases and synthetic API/UI behavior remain intact. Two new
 source-authored literal cases check persisted receipts, fingerprints, wire shape
 and the five-table schema; they are not historical binary captures.
